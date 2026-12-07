@@ -1,62 +1,62 @@
 [
   {
-    "behavior": "Device (e.g. phone) in Bed",
-    "partial": "Devi",
-    "typo": "Device (e.g. phone) in Bez",
-    "synonym": "ALT_device (e.g. phone) in bed"
+    "behavior": "Dairy-Free Diet",
+    "partial": "Dair",
+    "typo": "Dairy-Free Diez",
+    "synonym": "ALT_dairy-free diet"
   },
   {
-    "behavior": "Sauna",
-    "partial": "Saun",
-    "typo": "Saunz",
-    "synonym": "ALT_sauna"
+    "behavior": "Red Light Therapy",
+    "partial": "Red ",
+    "typo": "Red Light Therapz",
+    "synonym": "ALT_red light therapy"
   },
   {
-    "behavior": "Read in Bed",
-    "partial": "Read",
-    "typo": "Read in Bez",
-    "synonym": "ALT_read in bed"
+    "behavior": "Prenatal Vitamins",
+    "partial": "Pren",
+    "typo": "Prenatal Vitaminz",
+    "synonym": "ALT_prenatal vitamins"
   },
   {
-    "behavior": "Protein",
-    "partial": "Prot",
-    "typo": "Proteiz",
-    "synonym": "ALT_protein"
+    "behavior": "Postmenopause",
+    "partial": "Post",
+    "typo": "Postmenopausz",
+    "synonym": "ALT_postmenopause"
   },
   {
-    "behavior": "Injured",
-    "partial": "Inju",
-    "typo": "Injurez",
-    "synonym": "ALT_injured"
+    "behavior": "Alcohol",
+    "partial": "Alco",
+    "typo": "Alcohoz",
+    "synonym": "ALT_alcohol"
   },
   {
-    "behavior": "Late Meal",
-    "partial": "Late",
-    "typo": "Late Meaz",
-    "synonym": "ALT_late meal"
+    "behavior": "Prescription Pain Medication",
+    "partial": "Pres",
+    "typo": "Prescription Pain Medicatioz",
+    "synonym": "ALT_prescription pain medication"
   },
   {
-    "behavior": "Commute To Work",
-    "partial": "Comm",
-    "typo": "Commute To Worz",
-    "synonym": "ALT_commute to work"
+    "behavior": "Ramadan",
+    "partial": "Rama",
+    "typo": "Ramadaz",
+    "synonym": "ALT_ramadan"
   },
   {
-    "behavior": "Nasal Strip",
-    "partial": "Nasa",
-    "typo": "Nasal Striz",
-    "synonym": "ALT_nasal strip"
+    "behavior": "Electrolytes",
+    "partial": "Elec",
+    "typo": "Electrolytez",
+    "synonym": "ALT_electrolytes"
   },
   {
-    "behavior": "Radiation Therapy",
-    "partial": "Radi",
-    "typo": "Radiation Therapz",
-    "synonym": "ALT_radiation therapy"
+    "behavior": "Sleep Mask",
+    "partial": "Slee",
+    "typo": "Sleep Masz",
+    "synonym": "ALT_sleep mask"
   },
   {
-    "behavior": "Hot Tub",
-    "partial": "Hot ",
-    "typo": "Hot Tuz",
-    "synonym": "ALT_hot tub"
+    "behavior": "Feel Purpose",
+    "partial": "Feel",
+    "typo": "Feel Purposz",
+    "synonym": "ALT_feel purpose"
   }
 ]
